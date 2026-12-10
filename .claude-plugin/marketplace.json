@@ -1,0 +1,15 @@
+{
+  "name": "muteware",
+  "description": "Plugins by Muteware: finance, e-invoice and Dutch tender tools for your assistant.",
+  "owner": {
+    "name": "Muteware",
+    "email": "support@muteware.com"
+  },
+  "plugins": [
+    {
+      "name": "muteware-mcp",
+      "source": "./",
+      "description": "Check and calculate IBANs, look up EU VAT numbers in VIES, check and read e-invoices (Peppol, XRechnung, ZUGFeRD, Factur-X) and search Dutch public tenders. Three free remote MCP servers by Muteware, no key needed."
+    }
+  ]
+}

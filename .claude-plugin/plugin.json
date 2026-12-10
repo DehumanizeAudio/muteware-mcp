@@ -1,0 +1,27 @@
+{
+  "name": "muteware-mcp",
+  "version": "1.1.0",
+  "description": "Check and calculate IBANs, look up EU VAT numbers in VIES, check and read e-invoices (Peppol, XRechnung, ZUGFeRD, Factur-X) and search Dutch public tenders. Three free remote MCP servers by Muteware, no key needed.",
+  "author": {
+    "name": "Muteware",
+    "email": "support@muteware.com",
+    "url": "https://muteware.com/"
+  },
+  "homepage": "https://muteware.com/developers/mcp/",
+  "repository": "https://github.com/DehumanizeAudio/muteware-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "iban",
+    "vat",
+    "vies",
+    "e-invoicing",
+    "xrechnung",
+    "peppol",
+    "tenders",
+    "finance"
+  ],
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://muteware.com/privacy/",
+  "mcpServers": "./mcp.json"
+}
