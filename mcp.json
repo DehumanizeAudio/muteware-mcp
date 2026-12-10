@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "muteware-finance-tools": {
+      "type": "streamable-http",
+      "url": "https://muteware.com/mcp"
+    },
+    "muteware-e-invoice-tools": {
+      "type": "streamable-http",
+      "url": "https://muteware.com/mcp/e-invoice"
+    },
+    "muteware-dutch-tenders": {
+      "type": "streamable-http",
+      "url": "https://muteware.com/mcp/tenders"
+    }
+  }
+}

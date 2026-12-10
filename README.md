@@ -22,7 +22,13 @@ claude mcp add --transport http muteware-e-invoice-tools https://muteware.com/mc
 claude mcp add --transport http muteware-dutch-tenders https://muteware.com/mcp/tenders
 ```
 
-**Cursor, VS Code and other clients:** see [examples](examples/).
+**Claude Code, all three at once as a plugin:**
+
+```
+/plugin install muteware-mcp --marketplace DehumanizeAudio/muteware-mcp
+```
+
+**Cursor, VS Code and other clients:** see [examples](examples/). This repository is also a plugin in the Agent Plugins format (`plugin.json` and `mcp.json`), for clients that install plugins from a repository.
 
 ## What the answers are and are not
 
@@ -34,6 +40,8 @@ claude mcp add --transport http muteware-dutch-tenders https://muteware.com/mcp/
 ## Privacy
 
 Nothing a tool receives is stored or written to a log. We only count which tool was called and by which kind of program. A VAT number is passed on to VIES of the European Commission, and that answer is kept for at most a day so the same number is not asked twice. Answers from TenderNed are kept for at most an hour. The servers keep no sessions.
+
+Privacy policy: https://muteware.com/privacy/
 
 ## Questions
 
