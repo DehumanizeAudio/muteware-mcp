@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "muteware-finance-tools": {
+      "url": "https://muteware.com/mcp"
+    },
+    "muteware-e-invoice-tools": {
+      "url": "https://muteware.com/mcp/e-invoice"
+    },
+    "muteware-dutch-tenders": {
+      "url": "https://muteware.com/mcp/tenders"
+    }
+  }
+}
